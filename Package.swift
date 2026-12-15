@@ -13,7 +13,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/vbmobile/AMADocModel", .upToNextMinor(from: "4.3.0")),
+        .package(url: "https://github.com/vbmobile/AMADocModel", .upToNextMinor(from: "4.4.0")),
         .package(url: "https://github.com/vbmobile/AMANFCPassportReader", exact: "2.3.6"),
         .package(url: "https://github.com/CocoaLumberjack/CocoaLumberjack.git", from: "3.8.0"),
         .package(url: "https://github.com/vbmobile/AMAUtils", .upToNextMinor(from: "3.0.8")),
@@ -22,8 +22,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AMADocRFIDReadiOS",
-            url: "https://vbmobileidstorage.blob.core.windows.net/ios/AMADocRFIDReadiOS/AMADocRFIDReadiOS-4.4.0.zip",
-            checksum: "f28d1a98b586745692b2631828580e369d10a83f57d4e571fac124a149f0f5d0"
+            url: "https://vbmobileidstorage.blob.core.windows.net/1a-ios/AMADocRFIDReadiOS/AMADocRFIDReadiOS-4.5.0.zip",
+            checksum: "081b7d6e032617a0c823ecaf97c23e69f5ab5944c79cb33f634cfea86e9a4950"
         ),
         .target(
             name: "AMADocRFIDReadiOSWrapper",
